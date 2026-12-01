@@ -1,0 +1,64 @@
+{
+  "repo": "Lenovo-IdeaPad-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo IdeaPad Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo IdeaPad Intel (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "ideapad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/15sIML 2020",
+      "slug": "lenovo-ideapad-15siml-2020-efi",
+      "title_en": "Lenovo IdeaPad 15sIML 2020",
+      "folder": "Lenovo-IdeaPad-15sIML-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/300-15ISK",
+      "slug": "lenovo-ideapad-300-15isk-efi",
+      "title_en": "Lenovo IdeaPad 300-15ISK",
+      "folder": "Lenovo-IdeaPad-300-15ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/300S-14ISK",
+      "slug": "lenovo-ideapad-300s-14isk-efi",
+      "title_en": "Lenovo IdeaPad 300S-14ISK",
+      "folder": "Lenovo-IdeaPad-300S-14ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/310 510 520 IKB",
+      "slug": "lenovo-ideapad-310-510-520-ikb-efi",
+      "title_en": "Lenovo IdeaPad 310 510 520 IKB",
+      "folder": "Lenovo-IdeaPad-310-510-520-IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/310S 320S 330S 520S 530S IKB",
+      "slug": "lenovo-ideapad-310s-320s-330s-520s-530s-ikb-efi",
+      "title_en": "Lenovo IdeaPad 310S 320S 330S 520S 530S IKB",
+      "folder": "Lenovo-IdeaPad-310S-320S-330S-520S-530S-IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/IdeaPad/510-15ISK",
+      "slug": "lenovo-ideapad-510-15isk-efi",
+      "title_en": "Lenovo IdeaPad 510-15ISK",
+      "folder": "Lenovo-IdeaPad-510-15ISK",
+      "version": "1.0.8"
+    }
+  ]
+}
