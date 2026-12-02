@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **Lenovo IdeaPad 15sIML 2020** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-15sIML-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-15siml-2020-efi/)
-- **Lenovo IdeaPad 300-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-300-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-300-15isk-efi/)
-- **Lenovo IdeaPad 300S-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-300S-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-300s-14isk-efi/)
-- **Lenovo IdeaPad 310 510 520 IKB** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-310-510-520-IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-310-510-520-ikb-efi/)
-- **Lenovo IdeaPad 310S 320S 330S 520S 530S IKB** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-310S-320S-330S-520S-530S-IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-310s-320s-330s-520s-530s-ikb-efi/)
-- **Lenovo IdeaPad 510-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-510-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-510-15isk-efi/)
+- **Lenovo IdeaPad 15sIML 2020** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-15sIML-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-15siml-2020-hackintosh-efi/)
+- **Lenovo IdeaPad 300-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-300-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-300-15isk-hackintosh-efi/)
+- **Lenovo IdeaPad 300S-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-300S-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-300s-14isk-hackintosh-efi/)
+- **Lenovo IdeaPad 310 510 520 IKB** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-310-510-520-IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-310-510-520-ikb-hackintosh-efi/)
+- **Lenovo IdeaPad 310S 320S 330S 520S 530S IKB** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-310S-320S-330S-520S-530S-IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-310s-320s-330s-520s-530s-ikb-hackintosh-efi/)
+- **Lenovo IdeaPad 510-15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-510-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-510-15isk-hackintosh-efi/)
 
 ## Installation Guide
 
